@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Circular Progress Bar</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="scroll">
+    <a href="#"><iconify-icon icon="fe:arrow-up" width="30" height="30"></iconify-icon></a>
+  </div>
+
+  <div class="progressScroll"></div>
+
+  <!-- Center Circular Progress Bar -->
+  <div class="centerProgress">
+    <svg width="220" height="220">
+      <defs>
+        <!-- Multi-color gradient -->
+        <linearGradient id="multiColor" x1="0%" y1="0%" x2="100%" y2="0%">
+          <stop offset="0%" stop-color="#ff005a"/>
+          <stop offset="25%" stop-color="#ff7b00"/>
+          <stop offset="50%" stop-color="#ffe600"/>
+          <stop offset="75%" stop-color="#00ff88"/>
+          <stop offset="100%" stop-color="#0077ff"/>
+        </linearGradient>
+      </defs>
+      <circle class="centerBg" cx="110" cy="110" r="90"></circle>
+      <circle class="centerMain" cx="110" cy="110" r="90"></circle>
+    </svg>
+    <span class="centerValue">0%</span>
+  </div>
+
+  <script src="https://code.iconify.design/iconify-icon/3.0.0/iconify-icon.min.js"></script>
+  <script src="apps.js"></script>
+</body>
+</html>

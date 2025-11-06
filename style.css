@@ -1,0 +1,87 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  height: 2000px;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* scroll button */
+.scroll {
+  position: fixed;
+  right: 30px;
+  bottom: 0px;
+  transition: all 0.3s ease;
+  visibility: hidden;
+  opacity: 0;
+}
+.scroll a {
+  background: #CD2C58;
+  color: #fff;
+  border-radius: 5px;
+  width: 50px;
+  height: 50px;
+  align-items: center;
+  justify-content: center;
+  display: flex;
+  cursor: pointer;
+}
+.scroll.scroll-active {
+  bottom: 30px;
+  visibility: visible;
+  opacity: 1;
+}
+
+/* top progress bar */
+.progressScroll {
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 5px;
+  background-color: red;
+  width: 0%;
+  z-index: 99;
+}
+
+/* center circular progress bar */
+.centerProgress {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 220px;
+  height: 220px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 10;
+}
+
+.centerBg {
+  fill: none;
+  stroke: #eee;
+  stroke-width: 12;
+}
+
+.centerMain {
+  fill: none;
+  stroke: url(#multiColor);
+  stroke-width: 12;
+  stroke-linecap: round;
+  transform: rotate(-90deg);
+  transform-origin: 50% 50%;
+  stroke-dasharray: 565;
+  stroke-dashoffset: 565;
+  transition: stroke-dashoffset 0.25s linear;
+}
+
+.centerValue {
+  position: absolute;
+  font-size: 32px;
+  font-weight: bold;
+  color: #CD2C58;
+}
